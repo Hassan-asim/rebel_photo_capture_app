@@ -1,0 +1,140 @@
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(circle at 10% 20%, rgba(248, 113, 113, 0.16) 0, transparent 45%),
+    radial-gradient(circle at 80% 0%, rgba(56, 189, 248, 0.16) 0, transparent 50%),
+    radial-gradient(circle at 0% 100%, rgba(244, 114, 182, 0.12) 0, transparent 45%),
+    radial-gradient(circle at 100% 100%, rgba(52, 211, 153, 0.12) 0, transparent 45%),
+    #ffffff;
+}
+
+.home-screen,
+.preview-screen,
+.camera-screen,
+.confirmation-screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.5rem 3rem;
+}
+
+.home-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.75rem;
+  text-align: center;
+}
+
+.home-banner {
+  max-width: min(720px, 100%);
+  border-radius: 1.5rem;
+  box-shadow: 0 26px 65px rgba(15, 23, 42, 0.45);
+}
+
+.home-title {
+  font-size: 2.6rem;
+  margin-bottom: 0.5rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #ef4444, #22d3ee, #f97316);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.home-subtitle {
+  max-width: 480px;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #9ca3af;
+}
+
+.home-meta {
+  max-width: 480px;
+  text-align: center;
+  margin-top: -1rem;
+  margin-bottom: 1.5rem;
+  color: #6b7280;
+}
+
+.primary-button,
+.secondary-button {
+  border-radius: 999px;
+  padding: 0.75rem 1.75rem;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.15s ease,
+    color 0.15s ease, border-color 0.15s ease;
+}
+
+.primary-button {
+  background: #ef4444;
+  color: #f9fafb;
+  box-shadow: 0 14px 35px rgba(239, 68, 68, 0.35);
+}
+
+.primary-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 20px 45px rgba(239, 68, 68, 0.55);
+}
+
+.secondary-button {
+  background: #ffffff;
+  color: #111827;
+  border: 1px solid rgba(248, 113, 113, 0.6);
+}
+
+.secondary-button:hover {
+  background: #f9fafb;
+  border-color: rgba(34, 211, 238, 0.85);
+}
+
+.button-row {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.preview-media {
+  max-width: 960px;
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  border: 2px solid rgba(148, 163, 184, 0.6);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.9);
+}
+
+.preview-frame {
+  position: relative;
+  display: inline-block;
+}
+
+.preview-watermark {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  max-width: 96px;
+  opacity: 0.95;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.8));
+}
+
+@media (max-width: 640px) {
+  .home-title {
+    font-size: 1.8rem;
+  }
+
+  .button-row {
+    flex-direction: column-reverse;
+    width: 100%;
+  }
+
+  .button-row button {
+    width: 100%;
+  }
+}

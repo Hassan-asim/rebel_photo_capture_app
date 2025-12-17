@@ -1,0 +1,37 @@
+.splash-screen {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #1e293b 0, #020617 60%);
+  z-index: 50;
+}
+
+.splash-logo-wrap {
+  padding: 0.9rem 1.6rem;
+  border-radius: 999px;
+  border: 2px solid rgba(148, 163, 184, 0.7);
+  background: rgba(15, 23, 42, 0.85);
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.9);
+}
+
+.splash-logo-image {
+  display: block;
+  max-width: 200px;
+  height: auto;
+}
+
+.splash-tagline {
+  margin-top: 1.25rem;
+  color: #9ca3af;
+}
+
+@media (max-width: 640px) {
+  .splash-logo-image {
+    max-width: 160px;
+  }
+}
+
+
